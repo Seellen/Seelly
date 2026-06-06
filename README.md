@@ -1,2 +1,0 @@
-# Seelly
-Rust Shell
